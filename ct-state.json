@@ -2,14 +2,14 @@
   "version": 2,
   "domains": {
     "catatsuy.org": {
-      "after": "19228031653",
+      "after": "19247479552",
       "issuers": [
         "Let's Encrypt"
       ],
       "include_subdomains": true
     },
     "matw.co": {
-      "after": "19228032434",
+      "after": "19247490954",
       "issuers": [
         "Let's Encrypt"
       ],
